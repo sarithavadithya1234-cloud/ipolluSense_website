@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iPollusense Dashboard</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="dashboard">
+        <!-- Image at the top-left -->
+        <div id="img">
+            <img src="https://arko-d.github.io/ipollusense-web/cllg_logo.png" alt="Example Image" width="60" height="60">
+        </div>
+    
+        <!-- Centered Heading and Refresh Button -->
+        <div id="center-container">
+            <h1 id="name">i pollusense</h1>
+            <button id="refresh-button" onclick="refreshPage()">🔄</button>
+        </div>
+    
+        <!-- Icon Button at Bottom-Right -->
+        <div class="info-button" onclick="togglePopup()">i</div>
+    <div class="popup-container" id="popup">
+        <div class="popup-content">
+            <h2>About i Pollusense</h2>
+            <iframe src="https://www.youtube.com/embed/IoFGSmLn-QE" allowfullscreen></iframe>
+            <p>i Pollusense is an innovative platform designed to monitor air pollution levels in real-time, providing accurate data visualization.</p>
+            <button class="close-button" onclick="togglePopup()">Close</button>
+        </div>
+    </div>
+    
+        </div>
+    <div>
+        <div id="net">
+            <div id="network-status">Checking...</div>
+         </div>
+    <div class="dashboard1">
+        <div class="graph-container">
+            <canvas id="airQualityChart"></canvas>
+            <div class="auto-refresh-container">
+                <input type="checkbox" id="autoRefresh" class="auto-refresh-toggle" onclick="toggleAutoRefresh()">
+                <label for="autoRefresh">Auto Refresh</label>
+            </div>
+            <button class="refresh-btn" onclick="refreshData()">Change Pollutant</button>
+        </div>
+        <div class="info-container">
+            <div class="slides" id="slides"></div>
+        </div>
+        
+    </div>
+    
+    <script src="java.js" defer></script>
+</body>
+</html>
